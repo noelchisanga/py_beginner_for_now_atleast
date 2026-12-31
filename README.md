@@ -1,10 +1,8 @@
-# Party Invitation Manager 
-A Python script that manages guest list, prints invitations, and sends apologies to guests who can't be accommodated.
+# Python Beginner Projects
 
-## How to run
-python3 party.py
+This repository contains small Python projects I am building while learning Python. 
 
-## Concepts practiced 
-- Lists and list methods (pop, remove)
-- for loops
-- f-strings 
+## Projects
+### 01. Party Invitation 
+A program that manages a guest list and prints personalized party invitations. 
+[View project](01-party_invitation/)
